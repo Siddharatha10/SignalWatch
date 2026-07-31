@@ -1,0 +1,122 @@
+[
+  {
+    "raw": {
+      "event_id": "EVT-1146",
+      "company_name": "Orchid Textiles",
+      "category": "supply_chain",
+      "severity": 7,
+      "confidence": 0.7,
+      "published_at": "June 13, 2026",
+      "country": "Australia",
+      "source": "Market Signals Digest",
+      "description": "A component shortage forced a production slowdown across three southern states.",
+      "origin": "api"
+    },
+    "reason": "invalid severity: 7"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1144",
+      "company_name": null,
+      "category": "supplychain",
+      "severity": "3",
+      "confidence": 0.7,
+      "published_at": "13-06-2026",
+      "country": "United States",
+      "source": "Market Signals Digest",
+      "description": "Port congestion in two key districts delayed inbound shipments by several weeks.",
+      "origin": "api"
+    },
+    "reason": "missing company_name; unrecognised category: 'supplychain'"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1147",
+      "company_name": "Zephyr Chemicals",
+      "category": "legal_regulatory",
+      "severity": "high",
+      "confidence": 0.7,
+      "published_at": "July 09, 2026",
+      "country": "Singapore",
+      "source": "National Filings Registry",
+      "description": "An environmental clearance for a facility was placed under review.",
+      "origin": "api"
+    },
+    "reason": "invalid severity: 'high'"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1143",
+      "company_name": "",
+      "category": "cybersecurity",
+      "severity": 2,
+      "confidence": 0.7,
+      "published_at": "2026-07-20T20:00:00Z",
+      "country": "Australia",
+      "source": "National Filings Registry",
+      "description": "Customer records were exposed following a misconfiguration in an internal billing platform.",
+      "origin": "api"
+    },
+    "reason": "missing company_name"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1145",
+      "company_name": "Cobalt Financial Group",
+      "category": "financial",
+      "severity": 0,
+      "confidence": 0.7,
+      "published_at": "09-07-2026",
+      "country": "uae",
+      "source": "Open Corporate Records",
+      "description": "A planned fundraise of roughly 12 percent of annual revenue was withdrawn before pricing.",
+      "origin": "api"
+    },
+    "reason": "invalid severity: 0"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1149",
+      "company_name": "Silverline Telecom",
+      "category": "leadership",
+      "severity": "1",
+      "confidence": "-0.2",
+      "published_at": "09-07-2026",
+      "country": "Germany",
+      "source": "Public Business Monitor",
+      "description": "The board announced an unplanned transition for the chief compliance officer position.",
+      "origin": "csv"
+    },
+    "reason": "invalid confidence: '-0.2'"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1148",
+      "company_name": "Peregrine Capital",
+      "category": "fraud_reputation",
+      "severity": "5",
+      "confidence": "1.4",
+      "published_at": "2026-06-13T04:45:00Z",
+      "country": "India",
+      "source": "Regional Trade Wire",
+      "description": "Whistleblower allegations of expense irregularities were made public.",
+      "origin": "csv"
+    },
+    "reason": "invalid confidence: '1.4'"
+  },
+  {
+    "raw": {
+      "event_id": "EVT-1150",
+      "company_name": "Cedarwood Foods",
+      "category": "financial",
+      "severity": "4",
+      "confidence": "0.7",
+      "published_at": "not-a-date",
+      "country": "United States",
+      "source": "Public Business Monitor",
+      "description": "A credit rating agency revised the outlook to negative.",
+      "origin": "csv"
+    },
+    "reason": "unparseable published_at: 'not-a-date'"
+  }
+]

@@ -1,0 +1,27 @@
+company_name,risk_score,risk_level,event_count,top_categories,country
+Obsidian Mining,70.69,High,8,"['legal_regulatory', 'financial', 'cybersecurity']",Germany
+Cobalt Financial Group,65.82,Medium,10,"['fraud_reputation', 'financial', 'leadership']",India
+Helios Semiconductors,62.36,Medium,6,"['leadership', 'supply_chain', 'cybersecurity']",Singapore
+Ironvale Steelworks,60.8,Medium,1,['supply_chain'],United States
+Meridian Health Systems Ltd.,54.0,Medium,1,['legal_regulatory'],United Kingdom
+Meridian Health Systems,50.28,Medium,9,"['legal_regulatory', 'supply_chain', 'leadership']",United Kingdom
+Sable Pharmaceuticals,46.05,Medium,5,"['leadership', 'financial', 'supply_chain']",United Arab Emirates
+Peregrine Capital,45.67,Medium,9,"['financial', 'cybersecurity', 'leadership']",Singapore
+Cedarwood Foods,42.67,Medium,5,"['supply_chain', 'fraud_reputation', 'financial']",Japan
+Zephyr Chemicals,42.18,Medium,7,"['leadership', 'legal_regulatory', 'supply_chain']",United Arab Emirates
+Verdant Agro Industries,38.43,Low,4,"['leadership', 'supply_chain', 'cybersecurity']",United States
+Quantum Payments,35.3,Low,8,"['leadership', 'financial', 'cybersecurity']",Singapore
+Orchid Textiles,35.14,Low,4,"['leadership', 'supply_chain', 'cybersecurity']",India
+Aurora Energy Partners,33.82,Low,6,"['leadership', 'fraud_reputation', 'cybersecurity']",Germany
+Vantage Auto Motors,23.7,Low,6,"['leadership', 'legal_regulatory', 'fraud_reputation']",India
+Nimbus Cloud Services,23.06,Low,2,"['supply_chain', 'cybersecurity']",United Arab Emirates
+Lumen Retail Group,22.7,Low,6,"['leadership', 'supply_chain', 'financial']",United Arab Emirates
+Bluepeak Media Networks,21.32,Low,3,"['cybersecurity', 'fraud_reputation']",United Kingdom
+Silverline Telecom,18.72,Low,3,"['leadership', 'financial']",United States
+Granite Construction,17.98,Low,4,"['supply_chain', 'fraud_reputation', 'leadership']",India
+Riverstone Hospitality,17.86,Low,5,"['supply_chain', 'fraud_reputation', 'leadership']",Singapore
+Halcyon Insurance,15.71,Low,8,"['leadership', 'legal_regulatory', 'cybersecurity']",United Arab Emirates
+Northstar Logistics,13.77,Low,3,"['supply_chain', 'cybersecurity', 'fraud_reputation']",Australia
+Trident Marine Services,12.94,Low,6,"['cybersecurity', 'supply_chain', 'fraud_reputation']",United Arab Emirates
+Kestrel Airlines,12.82,Low,4,"['cybersecurity', 'leadership']",Australia
+Peregrine Capital Ltd.,9.96,Low,1,['legal_regulatory'],United States

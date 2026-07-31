@@ -1,0 +1,304 @@
+[
+  {
+    "company_name": "Obsidian Mining",
+    "risk_score": 70.69,
+    "risk_level": "High",
+    "event_count": 8,
+    "top_categories": [
+      "legal_regulatory",
+      "financial",
+      "cybersecurity"
+    ],
+    "country": "Germany"
+  },
+  {
+    "company_name": "Cobalt Financial Group",
+    "risk_score": 65.82,
+    "risk_level": "Medium",
+    "event_count": 10,
+    "top_categories": [
+      "fraud_reputation",
+      "financial",
+      "leadership"
+    ],
+    "country": "India"
+  },
+  {
+    "company_name": "Helios Semiconductors",
+    "risk_score": 62.36,
+    "risk_level": "Medium",
+    "event_count": 6,
+    "top_categories": [
+      "leadership",
+      "supply_chain",
+      "cybersecurity"
+    ],
+    "country": "Singapore"
+  },
+  {
+    "company_name": "Ironvale Steelworks",
+    "risk_score": 60.8,
+    "risk_level": "Medium",
+    "event_count": 1,
+    "top_categories": [
+      "supply_chain"
+    ],
+    "country": "United States"
+  },
+  {
+    "company_name": "Meridian Health Systems Ltd.",
+    "risk_score": 54.0,
+    "risk_level": "Medium",
+    "event_count": 1,
+    "top_categories": [
+      "legal_regulatory"
+    ],
+    "country": "United Kingdom"
+  },
+  {
+    "company_name": "Meridian Health Systems",
+    "risk_score": 50.28,
+    "risk_level": "Medium",
+    "event_count": 9,
+    "top_categories": [
+      "legal_regulatory",
+      "supply_chain",
+      "leadership"
+    ],
+    "country": "United Kingdom"
+  },
+  {
+    "company_name": "Sable Pharmaceuticals",
+    "risk_score": 46.05,
+    "risk_level": "Medium",
+    "event_count": 5,
+    "top_categories": [
+      "leadership",
+      "financial",
+      "supply_chain"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Peregrine Capital",
+    "risk_score": 45.67,
+    "risk_level": "Medium",
+    "event_count": 9,
+    "top_categories": [
+      "financial",
+      "cybersecurity",
+      "leadership"
+    ],
+    "country": "Singapore"
+  },
+  {
+    "company_name": "Cedarwood Foods",
+    "risk_score": 42.67,
+    "risk_level": "Medium",
+    "event_count": 5,
+    "top_categories": [
+      "supply_chain",
+      "fraud_reputation",
+      "financial"
+    ],
+    "country": "Japan"
+  },
+  {
+    "company_name": "Zephyr Chemicals",
+    "risk_score": 42.18,
+    "risk_level": "Medium",
+    "event_count": 7,
+    "top_categories": [
+      "leadership",
+      "legal_regulatory",
+      "supply_chain"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Verdant Agro Industries",
+    "risk_score": 38.43,
+    "risk_level": "Low",
+    "event_count": 4,
+    "top_categories": [
+      "leadership",
+      "supply_chain",
+      "cybersecurity"
+    ],
+    "country": "United States"
+  },
+  {
+    "company_name": "Quantum Payments",
+    "risk_score": 35.3,
+    "risk_level": "Low",
+    "event_count": 8,
+    "top_categories": [
+      "leadership",
+      "financial",
+      "cybersecurity"
+    ],
+    "country": "Singapore"
+  },
+  {
+    "company_name": "Orchid Textiles",
+    "risk_score": 35.14,
+    "risk_level": "Low",
+    "event_count": 4,
+    "top_categories": [
+      "leadership",
+      "supply_chain",
+      "cybersecurity"
+    ],
+    "country": "India"
+  },
+  {
+    "company_name": "Aurora Energy Partners",
+    "risk_score": 33.82,
+    "risk_level": "Low",
+    "event_count": 6,
+    "top_categories": [
+      "leadership",
+      "fraud_reputation",
+      "cybersecurity"
+    ],
+    "country": "Germany"
+  },
+  {
+    "company_name": "Vantage Auto Motors",
+    "risk_score": 23.7,
+    "risk_level": "Low",
+    "event_count": 6,
+    "top_categories": [
+      "leadership",
+      "legal_regulatory",
+      "fraud_reputation"
+    ],
+    "country": "India"
+  },
+  {
+    "company_name": "Nimbus Cloud Services",
+    "risk_score": 23.06,
+    "risk_level": "Low",
+    "event_count": 2,
+    "top_categories": [
+      "supply_chain",
+      "cybersecurity"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Lumen Retail Group",
+    "risk_score": 22.7,
+    "risk_level": "Low",
+    "event_count": 6,
+    "top_categories": [
+      "leadership",
+      "supply_chain",
+      "financial"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Bluepeak Media Networks",
+    "risk_score": 21.32,
+    "risk_level": "Low",
+    "event_count": 3,
+    "top_categories": [
+      "cybersecurity",
+      "fraud_reputation"
+    ],
+    "country": "United Kingdom"
+  },
+  {
+    "company_name": "Silverline Telecom",
+    "risk_score": 18.72,
+    "risk_level": "Low",
+    "event_count": 3,
+    "top_categories": [
+      "leadership",
+      "financial"
+    ],
+    "country": "United States"
+  },
+  {
+    "company_name": "Granite Construction",
+    "risk_score": 17.98,
+    "risk_level": "Low",
+    "event_count": 4,
+    "top_categories": [
+      "supply_chain",
+      "fraud_reputation",
+      "leadership"
+    ],
+    "country": "India"
+  },
+  {
+    "company_name": "Riverstone Hospitality",
+    "risk_score": 17.86,
+    "risk_level": "Low",
+    "event_count": 5,
+    "top_categories": [
+      "supply_chain",
+      "fraud_reputation",
+      "leadership"
+    ],
+    "country": "Singapore"
+  },
+  {
+    "company_name": "Halcyon Insurance",
+    "risk_score": 15.71,
+    "risk_level": "Low",
+    "event_count": 8,
+    "top_categories": [
+      "leadership",
+      "legal_regulatory",
+      "cybersecurity"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Northstar Logistics",
+    "risk_score": 13.77,
+    "risk_level": "Low",
+    "event_count": 3,
+    "top_categories": [
+      "supply_chain",
+      "cybersecurity",
+      "fraud_reputation"
+    ],
+    "country": "Australia"
+  },
+  {
+    "company_name": "Trident Marine Services",
+    "risk_score": 12.94,
+    "risk_level": "Low",
+    "event_count": 6,
+    "top_categories": [
+      "cybersecurity",
+      "supply_chain",
+      "fraud_reputation"
+    ],
+    "country": "United Arab Emirates"
+  },
+  {
+    "company_name": "Kestrel Airlines",
+    "risk_score": 12.82,
+    "risk_level": "Low",
+    "event_count": 4,
+    "top_categories": [
+      "cybersecurity",
+      "leadership"
+    ],
+    "country": "Australia"
+  },
+  {
+    "company_name": "Peregrine Capital Ltd.",
+    "risk_score": 9.96,
+    "risk_level": "Low",
+    "event_count": 1,
+    "top_categories": [
+      "legal_regulatory"
+    ],
+    "country": "United States"
+  }
+]
